@@ -27,6 +27,10 @@ predictive system for understanding, forecasting, and interpreting fuel price dy
 | 🔮 Prediction | Scenario-based fuel price forecasting |
 | 🧠 Ontology Insights | Rule-based economic risk intelligence |
 | 🏛 Policy & Investor Intelligence | Executive dashboard for decision-makers |
+| 🗃 Macro Data Panel | Unified monthly panel: fuel, inflation, CPI divisions, staples, trade, activity proxy |
+| 🔗 Fuel Shock Transmission | Isolates fuel shocks from oil & FX; size and timing of pass-through to inflation, food, transport, activity |
+| 📉 Inflation Forecast | ARX inflation forecast with fan chart and rolling backtest |
+| 🎯 Fuel Shock Scenarios | What a +5% / +10% / +20% fuel-price rise does to inflation, the economy and households |
 
 ---
 
@@ -37,10 +41,14 @@ predictive system for understanding, forecasting, and interpreting fuel price dy
 - **7+ ML models** with feature importance
 - **Ontology engine** for economic risk scoring
 - **Scenario simulation** for policy analysis
+- **Fuel Shock → Inflation & Economy model**: local projections + VAR estimate how pump-price
+  changes pass through to headline, food and transport inflation, economic activity and staple prices
 
 ---
-> 📁 Data source: `data/fuel.csv` — monthly observations with Date, Dollar (USD/ZMW), 
-> Crude Oil (Brent & Dubai), Petrol, Diesel, and Inflation.
+> 📁 Data sources: `data/fuel.csv` (pump prices, Brent & Dubai crude, USD/ZMW),
+> `data/zambia_raw.csv` (BoZ/ZamStats inflation, copper, maize, interest rates) and
+> `data/zamstats_clean.csv` (CPI by division, national average prices, trade).
+> Inflation throughout the app uses the official ZamStats/BoZ series.
 """)
 
 st.sidebar.success("Select a page above to get started.")

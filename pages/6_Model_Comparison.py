@@ -32,7 +32,7 @@ st.dataframe(
 )
 
 best = summary_df.iloc[0]
-st.success(f"🥇 Best Model: **{best['Model']}** — RMSE: {best['RMSE']:,.0f} | MAE: {best['MAE']:,.0f} | R²: {best['R2']:.4f}")
+st.success(f"🥇 Best Model: **{best['Model']}** — RMSE: {best['RMSE']:,.0f} | MAE: {best['MAE']:,.0f} | R²: {best['R²']:.4f}")
 
 # ── Bar chart comparison ───────────────────────────────────────────────────────
 st.markdown("---")
